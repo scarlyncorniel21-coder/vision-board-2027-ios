@@ -1,0 +1,26 @@
+{
+  "name": "Vision Board 2027",
+  "short_name": "Vision 2027",
+  "description": "Tu tablero de metas 2027 estilo 2017 con fotos, notas y copia de seguridad por correo.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#EAE6DF",
+  "theme_color": "#1E2D3B",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
